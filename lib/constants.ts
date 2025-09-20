@@ -1,0 +1,14 @@
+export const DPI = 300
+export const INCH = DPI
+export const PAGE_W_IN = 8.5
+export const PAGE_H_IN = 11
+export const BLEED_IN = 0.125 // set 0 to disable bleed
+export const SAFE_IN = 0.25
+export const PAGE_W = Math.round(PAGE_W_IN * INCH)
+export const PAGE_H = Math.round(PAGE_H_IN * INCH)
+export const BLEED = Math.round(BLEED_IN * INCH)
+export const SAFE = Math.round(SAFE_IN * INCH)
+export const OCCASIONS = ['Birthday','Congratulations','Thank You'] as const
+export const STYLES = ['Photo-real','Watercolor','Flat vector','Retro print','Comic'] as const
+export const PAGE_W_IN_STR = `${PAGE_W_IN}in`
+export const PAGE_H_IN_STR = `${PAGE_H_IN}in`
